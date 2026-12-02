@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 NOVEMBER LOG</title>
+<style>
+:root{
+ --bg:#0d1020; --card:#181d38; --card2:#1e2444;
+ --ink:#f2f1ea; --sub:#a7abc2; --faint:#6f7492;
+ --amber:#ffb347; --teal:#3fd9c0; --pink:#ff7ab8; --blue:#7aa2ff;
+ --l1:#b388d9; --l2:#ff7ab8; --l3:#ff2e88;
+ --line:rgba(255,255,255,.09);
+}
+*{box-sizing:border-box}
+body{margin:0;background:
+ radial-gradient(900px 500px at 85% -5%, rgba(255,179,71,.14), transparent 60%),
+ radial-gradient(800px 600px at -10% 30%, rgba(63,217,192,.10), transparent 60%),
+ radial-gradient(700px 500px at 110% 75%, rgba(255,46,136,.10), transparent 60%),
+ var(--bg);
+ color:var(--ink);font:15px/1.7 "Hiragino Kaku Gothic ProN",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:auto;padding:34px 18px 64px}
+.kicker{letter-spacing:.34em;font-size:11px;color:var(--amber);font-weight:800}
+h1{font-size:clamp(42px,9vw,76px);line-height:.98;margin:10px 0 6px;font-weight:900}
+h1 .thin{display:block;font-size:clamp(17px,3.6vw,24px);font-weight:600;color:var(--sub);letter-spacing:.14em;margin-top:12px}
+.lede{color:var(--sub);max-width:660px;margin:14px 0 0}.lede b{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin:30px 0 12px}
+.big,.mini{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:20px}
+.big strong{font-size:clamp(46px,8vw,64px);line-height:1;display:block;color:var(--amber)}
+.big span,.mini span{font-size:12px;color:var(--sub);letter-spacing:.08em}
+.mini strong{font-size:32px;line-height:1.15;display:block}
+.mini small{color:var(--faint);font-size:11px;display:block;line-height:1.5}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini.teal strong{color:var(--teal)} .mini.pink strong{color:var(--pink)}
+.panel{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:20px;padding:22px;margin:22px 0}
+.panel h2{font-size:13px;letter-spacing:.22em;margin:0 0 16px;color:var(--sub);font-weight:800}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;gap:2px}
+.seg div{height:100%}
+.s-l1{background:var(--l1)} .s-l2{background:var(--l2)} .s-l3{background:var(--l3)} .s-none{background:#3a4066}
+.legend{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;margin-top:16px;font-size:13px}
+.legend div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:5px 0}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:7px}
+.note{font-size:12.5px;color:var(--sub)} .note b{color:var(--ink)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.tier{border-radius:14px;padding:12px 14px;border:1px solid var(--line)}
+.tier b{font-size:20px;display:block;line-height:1.2}
+.tier span{font-size:12px;color:var(--sub)}
+.tier.l1{background:rgba(179,136,217,.12)} .tier.l1 b{color:var(--l1)}
+.tier.l2{background:rgba(255,122,184,.12)} .tier.l2 b{color:var(--l2)}
+.tier.l3{background:rgba(255,46,136,.16)} .tier.l3 b{color:var(--l3)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 6px;position:sticky;top:0;padding:12px 0;background:linear-gradient(var(--bg) 75%,transparent);z-index:5}
+.filters button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--sub);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:700}
+.filters button.on{background:var(--amber);color:#1a1405;border-color:var(--amber)}
+.tl{position:relative;margin-top:10px;padding-left:34px}
+.tl:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--amber),var(--teal),var(--l3));opacity:.45;border-radius:2px}
+.day{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:12px 0}
+.day:before{content:"";position:absolute;left:-30px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--faint)}
+.day.meet:before{border-color:var(--amber)} .day.phone:before{border-color:var(--blue)} .day.none{opacity:.55} .day.none:before{border-color:#3a4066}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.date{font-weight:900;font-size:19px} .date small{color:var(--faint);font-weight:600;font-size:12px;margin-left:6px;letter-spacing:.1em}
+.badges{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.dur{font-size:12px;font-weight:800;color:var(--amber);background:rgba(255,179,71,.12);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.dur.call{color:var(--blue);background:rgba(122,162,255,.13)}
+.dur.ln1{color:var(--l1);background:rgba(179,136,217,.14)}
+.dur.ln2{color:var(--l2);background:rgba(255,122,184,.14)}
+.dur.ln3{color:#fff;background:var(--l3)}
+.day p{margin:7px 0 0;color:#d8d9e4;font-size:14px}
+.when{margin-top:8px;font-size:12.5px;color:var(--teal)}
+.tags{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.tag{font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--sub)}
+.tag.t-meet{color:var(--amber);border-color:rgba(255,179,71,.4)} .tag.t-phone{color:var(--blue);border-color:rgba(122,162,255,.4)}
+.hidden{display:none}
+footer{margin-top:34px;color:var(--faint);font-size:12px;border-top:1px solid var(--line);padding-top:18px}
+footer li{margin:5px 0}
+@media(max-width:680px){.hero{grid-template-columns:1fr 1fr}.big{grid-column:1/-1}.legend,.tiers{grid-template-columns:1fr}.tl{padding-left:26px}.day:before{left:-22px}}
+</style></head><body><main>
+
+<p class="kicker">NOVEMBER LOG</p>
+<h1>11月の記録<span class="thin">2026.11.01 — 11.30</span></h1>
+<p class="lede">集計は<b>記録日基準</b>、0時をまたぐ出来事は<b>実際の暦日</b>で書いた史実版。電話は元の記録自体が概算です。</p>
+
+<section class="hero">
+ <div class="big"><span>直接会った日</span><strong>15<span style="font-size:24px">日</span></strong><span>30日のうち、半分は会っていた</span></div>
+ <div class="mini teal"><span>電話した日</span><strong>13日</strong><small>1・2・4・5・9・11・12・16・20・22・24・26・30日／合計 約15時間40分（概算）</small></div>
+ <div class="mini pink"><span>LINEした日</span><strong>29日</strong><small>30日中、なかったのは23日だけ</small></div>
+</section>
+<div class="row2">
+ <div class="mini"><span>活動があった日</span><strong>29 / 30日</strong><small>電話・対面・LINEのいずれもなかったのは 11月23日だけ</small></div>
+ <div class="mini"><span>直接会った時間</span><strong>約50時間</strong><small>開始・終了に幅のある3日分を含む概算</small></div>
+</div>
+
+<section class="panel"><h2>LINEの濃さ — 3段階の目安（あらかじめ定義）</h2>
+ <div class="tiers">
+  <div class="tier l1"><span>少</span><b>1〜50回</b><span>ちょっとした連絡の日</span></div>
+  <div class="tier l2"><span>中</span><b>50〜150回</b><span>ふつうにやりとりした日</span></div>
+  <div class="tier l3"><span>多</span><b>150回以上</b><span>ラリーになった日</span></div>
+ </div>
+ <div class="seg">
+  <div class="s-l1" style="width:30%"></div><div class="s-l2" style="width:46.7%"></div><div class="s-l3" style="width:20%"></div><div class="s-none" style="width:3.3%"></div>
+ </div>
+ <div class="legend">
+  <div><span><i class="dot s-l1"></i>少（1〜50回）</span><b>9日</b></div>
+  <div><span><i class="dot s-l2"></i>中（50〜150回）</span><b>14日</b></div>
+  <div><span><i class="dot s-l3"></i>多（150回以上）</span><b>6日</b></div>
+  <div><span><i class="dot s-none"></i>なし（0回）</span><b>1日</b></div>
+ </div>
+ <p class="note" style="margin-top:14px">対象は11月1〜30日の全日。LINEのスタンプ・画像・通話履歴の行も含む<b>発言行数ベース</b>で、会話時間そのものではありません。具体的な回数は表記しません。</p>
+</section>
+
+<div class="filters">
+ <button class="on" data-f="all">全部</button><button data-f="meet">会った日</button><button data-f="phone">電話</button><button data-f="line">LINEあり</button><button data-f="none">何もなし</button>
+</div>
+
+<section class="tl" id="tl">
+<article class="day phone line"><div class="head"><div class="date">11.01<small>SUN</small></div><div class="badges"><span class="dur call">電話 約1:30</span><span class="dur ln2">LINE 中</span></div></div><p>1時間30分電話。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.02<small>MON</small></div><div class="badges"><span class="dur call">電話 約0:50</span><span class="dur ln1">LINE 少</span></div></div><p>50分電話。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+<article class="day line"><div class="head"><div class="date">11.03<small>TUE</small></div><div class="badges"><span class="dur ln1">LINE 少</span></div></div><p>電話・対面なし。LINEのみ。</p><div class="tags"><span class="tag">LINEのみ</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.04<small>WED</small></div><div class="badges"><span class="dur call">電話 約0:40</span><span class="dur ln1">LINE 少</span></div></div><p>40分電話。LINEは短時間のやりとり。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.05<small>THU</small></div><div class="badges"><span class="dur call">電話 約1:00</span><span class="dur ln1">LINE 少</span></div></div><p>1時間電話。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.06<small>FRI</small></div><div class="badges"><span class="dur">約6時間</span><span class="dur ln2">LINE 中</span></div></div><p>20時からドンキやら平やらトライアルやらドライブ。</p><p class="when">11/6 20:00 → 11/7 2:00 解散</p><div class="tags"><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day line"><div class="head"><div class="date">11.07<small>SAT</small></div><div class="badges"><span class="dur ln1">LINE 少</span></div></div><p>電話・対面は新規なし。LINEあり。</p><p class="when">未明 2:00 に、6日からの外出が終了</p><div class="tags"><span class="tag">LINEあり</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.08<small>SUN</small></div><div class="badges"><span class="dur">約5時間</span><span class="dur ln2">LINE 中</span></div></div><p>ゆこがマックに20時イン。終わったあと山岡家へ。</p><p class="when">11/9 1:00頃 → 11/9 6:00 解散</p><div class="tags"><span class="tag t-meet">外出</span></div></article>
+<article class="day meet phone line"><div class="head"><div class="date">11.09<small>MON</small></div><div class="badges"><span class="dur">外出 約4:15</span><span class="dur ln2">LINE 中</span></div></div><p>夕方に30分電話。0時15分にイオンの駐車場で車のライトをいじって、ドライブ。</p><p class="when">11/10 0:15 → 11/10 4:30 解散</p><div class="tags"><span class="tag t-phone">電話</span><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.10<small>TUE</small></div><div class="badges"><span class="dur">約5時間</span><span class="dur ln2">LINE 中</span></div></div><p>夕方からドライブして、イオンとかTSUTAYAへ。</p><p class="when">11/10 18:00 → 23:00 解散</p><div class="tags"><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.11<small>WED</small></div><div class="badges"><span class="dur call">電話 約1:30</span><span class="dur ln1">LINE 少</span></div></div><p>1時間30分電話。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+<article class="day meet phone line"><div class="head"><div class="date">11.12<small>THU</small></div><div class="badges"><span class="dur">外出 約3:30</span><span class="dur ln2">LINE 中</span></div></div><p>夕方に30分電話。0時半から吉野家に行って、ドライブ。</p><p class="when">11/13 0:30 → 11/13 4:00 解散</p><div class="tags"><span class="tag t-phone">電話</span><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.13<small>FRI</small></div><div class="badges"><span class="dur">約3:30</span><span class="dur ln2">LINE 中</span></div></div><p>午前中にディーラーに付き合って、サイゼへ。</p><p class="when">11/13 9:30 → 13:00 解散</p><div class="tags"><span class="tag t-meet">外出</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.14<small>SAT</small></div><div class="badges"><span class="dur">3:45未満</span><span class="dur ln1">LINE 少</span></div></div><p>マックでの勉強終わりに合流。無人ラーメンを観察して、好間工業団地から平の街中を探索。</p><p class="when">11/15 0:15 合流 → 11/15 4:00前 解散</p><div class="tags"><span class="tag t-meet">外出・探索</span></div></article>
+<article class="day line"><div class="head"><div class="date">11.15<small>SUN</small></div><div class="badges"><span class="dur ln1">LINE 少</span></div></div><p>マックにインしたけど、電話なしでLINEのみ。</p><p class="when">未明 4:00前に、14日からの外出が終了</p><div class="tags"><span class="tag">LINEのみ</span></div></article>
+<article class="day meet phone line"><div class="head"><div class="date">11.16<small>MON</small></div><div class="badges"><span class="dur">対面 0:40</span><span class="dur ln2">LINE 中</span></div></div><p>1時間30分電話して、17時40分から40分だけ会う。</p><p class="when">対面 11/16 17:40 → 18:20</p><div class="tags"><span class="tag t-phone">電話</span><span class="tag t-meet">対面</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.17<small>TUE</small></div><div class="badges"><span class="dur">約2時間</span><span class="dur ln1">LINE 少</span></div></div><p>1時から3時までドライブ。</p><p class="when">11/18 1:00 → 11/18 3:00</p><div class="tags"><span class="tag t-meet">ドライブ</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.18<small>WED</small></div><div class="badges"><span class="dur">約3時間</span><span class="dur ln2">LINE 中</span></div></div><p>20時45分から23時45分までドライブ。フォグライトの色変更と平のマック。</p><p class="when">11/18 20:45 → 23:45（未明には17日分のドライブもあり）</p><div class="tags"><span class="tag t-meet">ドライブ</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.19<small>THU</small></div><div class="badges"><span class="dur">約2:10</span><span class="dur ln2">LINE 中</span></div></div><p>昼過ぎから自分のイン直前までお出かけ。オートバックスと、平にドライブ。</p><p class="when">11/19 14:30 → 16:40 ※「2時半」は14時30分</p><div class="tags"><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.20<small>FRI</small></div><div class="badges"><span class="dur call">電話 計 約2:20</span><span class="dur ln3">LINE 多</span></div></div><p>0時半から1時間電話。朝から1日中、彼氏のことでLINE。昼に10分、夕方に1時間、夜中に10分くらい電話。</p><p class="when">夜中の電話は暦上 11/21 3:00頃／LINEは期間中 最大</p><div class="tags"><span class="tag t-phone">電話 ×4</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.21<small>SAT</small></div><div class="badges"><span class="dur">約2時間</span><span class="dur ln3">LINE 多</span></div></div><p>マック終わりに1時頃から3時までドライブ。平から小名浜へ。</p><p class="when">11/22 1:00頃 → 11/22 3:00</p><div class="tags"><span class="tag t-meet">ドライブ</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.22<small>SUN</small></div><div class="badges"><span class="dur call">電話 約0:20</span><span class="dur ln3">LINE 多</span></div></div><p>朝からLINE。直前まで、暇だからって20分くらい電話。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+<article class="day none"><div class="head"><div class="date">11.23<small>MON</small></div><div class="badges"><span class="dur ln1" style="color:var(--faint);background:rgba(255,255,255,.05)">LINE なし</span></div></div><p>電話・対面・LINE、すべてなし。</p><div class="tags"><span class="tag">何もなし</span></div></article>
+<article class="day meet phone line"><div class="head"><div class="date">11.24<small>TUE</small></div><div class="badges"><span class="dur">外出 2:30未満</span><span class="dur ln2">LINE 中</span></div></div><p>昼に1時間電話。夜はマックに勉強に来て、23時過ぎから1時半まで平方面にドライブ。3時までLINE。</p><p class="when">ドライブ 11/24 23時過ぎ → 11/25 1:30頃／LINEは 11/25 3:00まで（元の記録による）</p><div class="tags"><span class="tag t-phone">電話</span><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.25<small>WED</small></div><div class="badges"><span class="dur">全体 約5時間</span><span class="dur ln3">LINE 多</span></div></div><p>22時から1時半までココス。その後、勿来方面をドライブ。</p><p class="when">ココス 11/25 22:00 → 11/26 1:30／解散 11/26 3:00頃</p><div class="tags"><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.26<small>THU</small></div><div class="badges"><span class="dur call">電話 計 約2:40</span><span class="dur ln3">LINE 多</span></div></div><p>LINEでドライブに誘われるも、飲んでたから無理。23時頃に10分電話。1時頃から3時半まで2時間半電話。</p><p class="when">長い電話は暦上 11/27 1:00頃 → 3:30</p><div class="tags"><span class="tag t-phone">電話</span><span class="tag">ドライブの誘い（不成立）</span></div></article>
+<article class="day meet line"><div class="head"><div class="date">11.27<small>FRI</small></div><div class="badges"><span class="dur">約1:30以上</span><span class="dur ln2">LINE 中</span></div></div><p>20時頃からマックに勉強に来る。1時頃にクローズが終わって帰る時に、こっそり「行かね？」と誘われて、1時半から3時過ぎまでドライブ。</p><p class="when">ドライブは暦上 11/28 1:30 → 3:00過ぎ</p><div class="tags"><span class="tag t-meet">外出・ドライブ</span></div></article>
+<article class="day line"><div class="head"><div class="date">11.28<small>SAT</small></div><div class="badges"><span class="dur ln2">LINE 中</span></div></div><p>昼から家族の件でLINE。マック終わりに、寝れないから付き合ってって4時までLINE。</p><p class="when">夜のLINEは暦上 11/29 4:00まで</p><div class="tags"><span class="tag">LINE</span></div></article>
+<article class="day line"><div class="head"><div class="date">11.29<small>SUN</small></div><div class="badges"><span class="dur ln3">LINE 多</span></div></div><p>LINEのみ。電話・対面なし。</p><div class="tags"><span class="tag">LINEのみ</span></div></article>
+<article class="day phone line"><div class="head"><div class="date">11.30<small>MON</small></div><div class="badges"><span class="dur call">電話 約1:20</span><span class="dur ln2">LINE 中</span></div></div><p>昼過ぎから1時間20分電話。LINEあり。</p><div class="tags"><span class="tag t-phone">電話</span></div></article>
+</section>
+
+<footer><h2 style="font-size:13px;letter-spacing:.2em;color:var(--sub)">集計ルール</h2><ul>
+<li>電話・対面の集計は記録日基準。夜から翌日未明にかかる外出は始まった記録日に数え、翌日に重複計上しない。</li>
+<li>LINEの段階は、発言行数に基づく。スタンプ・画像・通話履歴の行を含む。段階は 少＝1〜50回／中＝50〜150回／多＝150回以上 で統一し（50回ちょうどの日は少に入れた）、具体的な回数は表記しない。1〜24日はLINEトーク履歴、25〜30日は追加記録に基づく。</li>
+<li>電話時間は元の記録が概算のため、合計「約15時間40分」も概算。</li>
+<li>対面時間は、開始・終了に幅のある日（14日・24日・27日）を含む概算で「約50時間」と表記した。</li>
+</main>
+<script>
+const btns=document.querySelectorAll('.filters button'),days=document.querySelectorAll('.day');
+btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;days.forEach(d=>{d.classList.toggle('hidden',!(f==='all'||d.classList.contains(f)))});}));
+</script>
+</body></html>
